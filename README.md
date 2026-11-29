@@ -10,7 +10,7 @@ A Streamlit prototype that explores a design question: **when should an AI syste
 
 *Example run for a small plane in 45 knots of wind and 5 miles of visibility with a 0.80 confidence threshold: the model gives a 0.20 safety probability, the dashed lines show the uncertainty range, and the system recommends caution. (The AI explanation is unavailable here because no access token was set.)*
 
-Final project for an undergraduate Artificial Intelligence course, completed as a group project with Tamara Jaber and Franklin Udensi. I wrote the code for the application and the model (see [My role](#my-role)).
+Final project for an undergraduate Artificial Intelligence course, completed as a group project with two other students. I wrote the code for the application and the model (see [My role](#my-role)).
 
 ## What it does
 
